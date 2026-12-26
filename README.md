@@ -4,6 +4,8 @@
 
 I'm Cyp (Cyprien). I'm a student currently enrolled in a Computer Science master course at INSA Lyon ! 
 
+> Note that I'm planning to move my account/github to [codeberg/cyp](https://codeberg.org/cyp)
+
 Here is a list of projects:
 - [WingOS](https://github.com/Supercip971/WingOS): a microkernel based operating system 
 - [cyp.sh](https://cyp.sh/): my website ! There is also a [blog](https://cyp.sh/blog) if you want.
